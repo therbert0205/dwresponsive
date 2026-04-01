@@ -1,0 +1,47 @@
+@charset "utf-8";
+
+@media screen and (max-width: 600px){
+	body{width: 90%;
+	margin-left: 5%;
+	margin-right: 5%;}
+	header{height: auto;
+	line-height: normal;}
+	.button-container {width: 100%;
+	gap: 0;
+	padding: 0;
+	border-style: solid;
+	flex-direction: column;
+	display: flex;
+	align-items: center;}
+	.btn{
+	width: 80%;
+	max-width: none;
+	display: block;
+	}
+	
+	indvidual-location, .textpic {
+		width: 100%;
+		max-width: 100%;
+	}	
+	.individual-location img, .textpic {
+		height: auto;
+		max-height: none;
+		width: 100%;
+		objet-fit: initial;
+	}
+	
+	.info-container {
+		max-width: 100%;
+		width: 100%; 
+		margin: 0;
+	}
+	.textpic {
+		width: 100%;
+		max-width: 100%;
+		height: auto;
+		align-items: center;
+	}
+	}
+	
+	
+

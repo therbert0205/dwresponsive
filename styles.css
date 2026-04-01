@@ -1,0 +1,159 @@
+@charset "utf-8";
+
+.button-container {
+    display: flex;
+	flex-direction: row;
+    padding: 0.5em;
+    justify-content: center;
+    text-align: center;
+	background-color: #000000;
+}
+.btn {
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 12px;
+    line-height: 45px;
+    max-width: 160px;
+    text-decoration: none;
+    margin: 10px;
+    width: 100%;
+}
+.btn-new{
+	outline: 1px solid;
+	outline-color: rgba(255,255,255,.5);
+	
+}
+.button-container :hover{
+	 background-color: #333333;
+    color: #ffffff;
+}
+
+
+*{
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+h1, h2, h3 {
+	padding: 10px 0;
+	font-family: Open Sans, sans-serif;
+}
+
+h1{
+	font-size: 42px;
+	text-align: left;
+}
+h3{
+	font-size: 30px;
+}
+p{
+	line-height: 140%;
+	margin: 10px 0;
+	
+}
+
+ul, p, a{
+	font-family: Open Sans, sans-serif;
+	font-size: 20px;
+}
+
+.info-container{
+	max-width: 90%;
+	margin: 0 auto;
+}
+
+header{
+	background: #000000;
+	padding: 20px 0;
+	z-index: 2;
+}
+
+
+
+header .container{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+
+.estes-banner{
+	position: relative;
+}
+
+.estes-banner h1{
+	position: absolute;
+	bottom: 20px;
+	left: 5%;
+	right: auto;
+	max-width: none;
+	margin: 0 auto;
+	color: #ffffff;
+	text-align: left;
+}
+
+.estes-banner:before{
+	content:"";
+	position: absolute;
+	background-color: #000000;
+	top: 0;
+	right: 0;
+	left: 0;
+	bottom: 0;
+	opacity: .5;
+}
+
+.estes-banner img{
+	width: 100%;
+	display: block;
+	max-height: 450px;
+	
+}
+
+
+.locations-container{
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.individual-location{
+	max-width: 70%;
+	margin: 20px auto;
+	border-bottom: 1px solid #cccccdc;
+	text-align: center;
+	width: 100%;
+	
+}
+
+.individual-location img{
+	width: 40%;
+	height: auto;
+	object-fit: cover;
+}
+
+.location-information{
+	list-style: none;
+	font-weight: bold;
+	display: none;
+}
+
+.location-information li{
+	margin: 10px 0;
+}
+
+.individual-location:hover .location-information{
+	display: block;
+}
+
+
+
+
+footer{
+	background-color: #333333;
+	text-align: center;
+	color: #ffffff;
+	padding: 20px 0;
+}.estes-banner .banner-text-overlay {
+    text-align: left;
+}
